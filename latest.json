@@ -1,14 +1,13 @@
 {
-    "version":  "0.10.0",
-    "downloadSize":  100994348,
+    "version":  "0.10.1",
+    "downloadSize":  100969991,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.10.0",
+    "title":  "Riftworks 0.10.1",
     "notes":  [
-                  "Erste Version zum Herunterladen – mit Launcher und automatischen Updates.",
-                  "Koop mit bis zu 8 Freunden auf schwebenden Inseln.",
-                  "Förderbänder, Eisenbahn, Seilbahn, Luftschiffe und Paletten-Logistik.",
-                  "Neue Spielfigur im Raumanzug, Farbe frei wählbar.",
-                  "Exo-Anzug: Lande-Rutschen; Böden und Wände per Ziehen bauen."
+                  "Bauen: Mit [B] zwischen Einzeln und Ziehen wechseln – Anfang klicken, Wände oder Böden bis zum Ende ziehen, nochmal klicken. Keine Wand mehr aus Versehen dahinter.",
+                  "Wasserkanister vom Regensammler laufen jetzt über Förderbänder.",
+                  "Hauptmenü: neue schwebende Insel mit ganzer Fabrik über dem Wolkenmeer.",
+                  "Fehlerbehebungen: Kesslers Stimme und Untertitel fehlten in der heruntergeladenen Version · Bohrer Mk2 ließ sich nicht auf Erz setzen."
               ]
 }
