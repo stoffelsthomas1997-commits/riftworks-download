@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riftworks – Download</title>
+<link rel="icon" href="favicon.ico">
+<style>
+  :root { --bg:#121417; --panel:#1c1f24; --line:#2a2e35; --text:#ece8e1; --muted:#9aa3ab; --orange:#f58f29; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:"Segoe UI",system-ui,sans-serif; line-height:1.6; }
+  header { display:flex; align-items:center; gap:14px; padding:22px 32px; border-bottom:4px solid var(--orange); }
+  header img { width:44px; height:44px; }
+  header b { font-size:22px; letter-spacing:.06em; }
+  header span { color:var(--muted); font-size:14px; }
+  .hero { position:relative; min-height:440px; background:url(hero.jpg) center/cover; display:flex; align-items:flex-end; }
+  .hero .box { background:rgba(18,20,23,.86); margin:32px; padding:26px 30px; border-radius:8px; max-width:560px; }
+  .tag { display:inline-block; background:var(--orange); color:#1a1206; font-weight:700; font-size:12px; padding:4px 9px; letter-spacing:.05em; }
+  h1 { font-size:34px; margin:12px 0 6px; line-height:1.2; }
+  .hero p { color:#c9ced3; margin:0 0 18px; }
+  .button { display:inline-block; background:var(--orange); color:#1a1206; font-weight:700; font-size:18px; padding:14px 26px; border-radius:6px; text-decoration:none; }
+  .button:hover { opacity:.88; }
+  .small { color:var(--muted); font-size:13px; margin-top:10px; }
+  main { max-width:960px; margin:0 auto; padding:34px 32px 60px; display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  section { background:var(--panel); border-radius:8px; padding:22px 24px; }
+  h2 { font-size:13px; letter-spacing:.08em; color:var(--orange); margin:0 0 10px; }
+  ul { margin:0; padding-left:20px; color:#c9ced3; }
+  footer { color:var(--muted); font-size:12px; text-align:center; padding:0 20px 40px; }
+  a { color:var(--orange); }
+  @media (max-width:760px) { main { grid-template-columns:1fr; } .hero .box { margin:16px; } }
+</style>
+</head>
+<body>
+<header><img src="logo.png" alt="Riftworks-Logo"><div><b>RIFTWORKS</b><br><span>Koop-Fabrik auf schwebenden Inseln</span></div></header>
+<div class="hero"><div class="box">
+  <span class="tag">BIS ZU 8 FREUNDE · KOOP</span>
+  <h1>Baut die Fabrik.<br>Flickt die Welt.</h1>
+  <p>Förderbänder, Züge und Luftschiffe zwischen schwebenden Inseln über einer zerbrochenen Mini-Erde.</p>
+  <a class="button" href="https://github.com/stoffelsthomas1997-commits/riftworks-download/releases/latest/download/Riftworks-Installer.exe">Riftworks herunterladen</a>
+  <div class="small" id="version">Windows 10 / 11 · 64 Bit · kostenlos</div>
+</div></div>
+<main>
+  <section><h2>SO GEHT’S</h2><ul>
+    <li>Den kleinen Installer laden und öffnen.</li>
+    <li>Er lädt das Spiel, prüft die Signatur und installiert ohne Administratorrechte.</li>
+    <li>Danach immer über <b>Riftworks</b> auf dem Desktop starten – Updates kommen automatisch.</li>
+  </ul><p class="small">Windows zeigt beim ersten Start evtl. eine SmartScreen-Warnung („Weitere Informationen“ → „Trotzdem ausführen“), weil die Datei nicht kostenpflichtig signiert ist.</p></section>
+  <section><h2 id="notes-title">NEU IN DIESER VERSION</h2><ul id="notes"><li>Wird geladen …</li></ul></section>
+</main>
+<footer>Riftworks · Spielstände bleiben bei Updates erhalten · <a href="https://github.com/stoffelsthomas1997-commits/riftworks-download/releases">Alle Versionen</a></footer>
+<script>
+fetch('latest.json', {cache:'no-store'}).then(r => r.json()).then(info => {
+  if (info.version) document.getElementById('version').textContent = 'Version ' + info.version + ' · Windows 10 / 11 · 64 Bit · kostenlos';
+  const list = document.getElementById('notes'); list.innerHTML = '';
+  (info.notes && info.notes.length ? info.notes : ['Die erste Version ist unterwegs.']).forEach(n => { const li = document.createElement('li'); li.textContent = n; list.appendChild(li); });
+}).catch(() => { document.getElementById('notes').innerHTML = '<li>Versionshinweise gerade nicht erreichbar.</li>'; });
+</script>
+</body>
+</html>
