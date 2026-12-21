@@ -1,15 +1,15 @@
 {
-    "version":  "0.10.2",
-    "downloadSize":  125179558,
+    "version":  "0.10.3",
+    "downloadSize":  125180854,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.10.2",
+    "title":  "Riftworks 0.10.3",
     "notes":  [
-                  "Musik: fünf eigene, entspannte Stücke – tagsüber hell, nachts ruhig, im Hauptmenü „Abendwolken“. Lautstärke unter Einstellungen → Audio → Musik.",
-                  "Lobby: Eine neue Welt startet erst, wenn der Host „Spiel starten“ drückt – alle sehen das Intro gemeinsam. Später beitreten geht weiterhin jederzeit.",
-                  "Online: Bricht die Verbindung kurz ab, verbindet das Spiel automatisch neu (bis zu 5 Sekunden), statt alle rauszuwerfen.",
-                  "Mausrad-Klick kopiert das angeschaute Bauteil mit Drehung und Farbe (Ping jetzt nur noch mit G).",
-                  "Pausenmenü: Der Host kann die Tageszeit einstellen und anhalten · Raum-Code mit „Kopieren“-Knopf.",
-                  "Fehlerbehebungen: Rutschen mit Strg nach dem Sprint geht jetzt für alle (nicht nur mit Exoanzug) · Bei einem Verbindungsabbruch kam fälschlich „Der Host hat das Spiel beendet“."
+                  "Bauen über den Inselrand: Beim Ziehen (B) folgt das Ende deinem Blick auch in die Luft – so baust du Brücken zu anderen Inseln (bis 40 m pro Zug).",
+                  "Von unten weiterbauen: An einer Wand entscheidet die Kante, auf die du zielst – Oberkante = oben drauf, Unterkante = darunter, sonst seitlich.",
+                  "Bodenplatten lassen sich auch von unten am Rand anbauen; an der Oberkante einer Wand kommt eine Decke bündig drauf.",
+                  "Lobby: Kesslers Begrüßung kommt erst nach der Landung – die Funksprüche im Intro laufen wieder zur richtigen Zeit.",
+                  "Online: sauberes Abmelden beim Beenden des Spiels.",
+                  "Fehlerbehebungen: Intro-Funk lief nach Start aus der Lobby verschoben · Fehlermeldungen beim Beenden einer Online-Sitzung."
               ]
 }
