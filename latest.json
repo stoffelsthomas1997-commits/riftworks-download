@@ -1,13 +1,15 @@
 {
-    "version":  "0.10.1",
-    "downloadSize":  100969991,
+    "version":  "0.10.2",
+    "downloadSize":  125179558,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.10.1",
+    "title":  "Riftworks 0.10.2",
     "notes":  [
-                  "Bauen: Mit [B] zwischen Einzeln und Ziehen wechseln – Anfang klicken, Wände oder Böden bis zum Ende ziehen, nochmal klicken. Keine Wand mehr aus Versehen dahinter.",
-                  "Wasserkanister vom Regensammler laufen jetzt über Förderbänder.",
-                  "Hauptmenü: neue schwebende Insel mit ganzer Fabrik über dem Wolkenmeer.",
-                  "Fehlerbehebungen: Kesslers Stimme und Untertitel fehlten in der heruntergeladenen Version · Bohrer Mk2 ließ sich nicht auf Erz setzen."
+                  "Musik: fünf eigene, entspannte Stücke – tagsüber hell, nachts ruhig, im Hauptmenü „Abendwolken“. Lautstärke unter Einstellungen → Audio → Musik.",
+                  "Lobby: Eine neue Welt startet erst, wenn der Host „Spiel starten“ drückt – alle sehen das Intro gemeinsam. Später beitreten geht weiterhin jederzeit.",
+                  "Online: Bricht die Verbindung kurz ab, verbindet das Spiel automatisch neu (bis zu 5 Sekunden), statt alle rauszuwerfen.",
+                  "Mausrad-Klick kopiert das angeschaute Bauteil mit Drehung und Farbe (Ping jetzt nur noch mit G).",
+                  "Pausenmenü: Der Host kann die Tageszeit einstellen und anhalten · Raum-Code mit „Kopieren“-Knopf.",
+                  "Fehlerbehebungen: Rutschen mit Strg nach dem Sprint geht jetzt für alle (nicht nur mit Exoanzug) · Bei einem Verbindungsabbruch kam fälschlich „Der Host hat das Spiel beendet“."
               ]
 }
