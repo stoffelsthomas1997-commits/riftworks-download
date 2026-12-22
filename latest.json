@@ -1,14 +1,12 @@
 {
-    "version":  "0.15.0",
-    "downloadSize":  140251557,
+    "version":  "0.15.1",
+    "downloadSize":  140250574,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.15.0",
+    "title":  "Riftworks 0.15.1",
     "notes":  [
-                  "Das Finale: Auf der Herzstück-Insel baut ihr einen Ring aus 8 Riss-Stabilisatoren und ein Steuerpult. Beim Einschalten erwacht der Riss-Wächter – besiegt ihn, dann schließt sich der Riss (mit Schlussszene, Abspann und neuen Funksprüchen von Kessler). Danach spielt ihr in derselben Welt weiter.",
-                  "Neu: die Weltkarte (Taste M). Alle Inseln mit Namen und Höhe, eure Gebäude, Bänder und Gleise, Mitspieler und Ziele. Mit Rechtsklick setzt ihr eine Markierung, die alle sehen.",
-                  "Neu: der Händler Nimbus. Ab Stufe 2 legt sein buntes Luftschiff ab und zu an eurer Start-Insel an. Am Tresen tauscht ihr Waren in großen Mengen gegen Alpha-Kerne, Wesenskristalle, alte Baupläne und Kosmetik.",
-                  "Drei neue Accessoires gibt es nur bei Nimbus: Kompass-Anhänger, Himmelswimpel und Fernrohr.",
-                  "Kleinere Verbesserungen: Die Garderobe nennt die Plätze jetzt eindeutig („Gürtel“ und „Am Gürtel“)."
+                  "Absturz behoben: Wer baute, während eine Treibgut-Insel in der Nähe vorbeitrieb, dessen Spiel konnte nach dem Absinken der Insel abstürzen – oft bei mehreren Mitspielern kurz nacheinander.",
+                  "Weitere mögliche Abstürze behoben: beim Gras auf verschwindenden Inseln und wenn ein Mitspieler während einer Rückführungs-Szene das Spiel verlässt.",
+                  "Bitte alle Mitspieler aktualisieren. Eure Spielstände bleiben erhalten."
               ]
 }
