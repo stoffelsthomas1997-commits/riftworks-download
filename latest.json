@@ -1,12 +1,15 @@
 {
-    "version":  "0.15.1",
-    "downloadSize":  140250574,
+    "version":  "0.16.0",
+    "downloadSize":  141102819,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.15.1",
+    "title":  "Riftworks 0.16.0",
     "notes":  [
-                  "Absturz behoben: Wer baute, während eine Treibgut-Insel in der Nähe vorbeitrieb, dessen Spiel konnte nach dem Absinken der Insel abstürzen – oft bei mehreren Mitspielern kurz nacheinander.",
-                  "Weitere mögliche Abstürze behoben: beim Gras auf verschwindenden Inseln und wenn ein Mitspieler während einer Rückführungs-Szene das Spiel verlässt.",
-                  "Bitte alle Mitspieler aktualisieren. Eure Spielstände bleiben erhalten."
+                  "Am Himmel ist was los: Meteoritenschauer bringen Krater mit seltenem Erz, und ein Zug aus 30 Himmelsrochen fliegt über eure Insel.",
+                  "Waffenrad mit [T]: bis zu sechs Werkzeuge und Waffen gleichzeitig dabei. Dazu ein Ping-Rad ([G] halten) und Gesten ([N]).",
+                  "Aufgabenbrett mit [O] für die ganze Gruppe, beschriftbare Schilder sowie Produktions-Rechner und Lager-Suche im Handbuch ([K]).",
+                  "Bauen leichter gemacht: Splitter und Verbinder passen überall in vorhandene Bänder, Höhenförderer laufen in beide Richtungen ([B]), die Bauliste löscht ihr mit [Entf].",
+                  "Jeder Baum lässt sich ernten oder absägen. Wer am Stumpf weitersägt, hat dort für immer Platz. Bäume im Schatten sind jetzt schön grün statt schwarz.",
+                  "Dazu kleinere Verbesserungen und Fehlerbehebungen. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
