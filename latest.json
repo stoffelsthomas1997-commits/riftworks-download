@@ -1,13 +1,14 @@
 {
-    "version":  "0.14.0",
-    "downloadSize":  138128442,
+    "version":  "0.15.0",
+    "downloadSize":  140251557,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.14.0",
+    "title":  "Riftworks 0.15.0",
     "notes":  [
-                  "Neu: der Zug-Fahrstuhl (Eisenbahn, ab Stufe 3). Er hebt ganze Züge auf andere Höhen – so erreicht ihr hoch gelegene Strecken und andere Inseln.",
-                  "Länge und Höhe frei: ein Sockel je Wagen (hintereinander setzen), Turmstücke stapeln den Fahrstuhl je 8 m höher. Das neue Stockwerk ergänzt sich auf allen Sockeln von selbst.",
-                  "Halte alle 8 m, wo ein Gleis anschließt – auch in der Mitte. Fährt der Zug oben auf derselben Seite weiter, wendet er im Fahrstuhl.",
-                  "Züge mit Fahrplan rufen den Fahrstuhl selbst. Von Hand: im Fahrstuhl-Menü [E] „Hierhin“ drücken oder im Führerstand Bild↑ / Bild↓."
+                  "Das Finale: Auf der Herzstück-Insel baut ihr einen Ring aus 8 Riss-Stabilisatoren und ein Steuerpult. Beim Einschalten erwacht der Riss-Wächter – besiegt ihn, dann schließt sich der Riss (mit Schlussszene, Abspann und neuen Funksprüchen von Kessler). Danach spielt ihr in derselben Welt weiter.",
+                  "Neu: die Weltkarte (Taste M). Alle Inseln mit Namen und Höhe, eure Gebäude, Bänder und Gleise, Mitspieler und Ziele. Mit Rechtsklick setzt ihr eine Markierung, die alle sehen.",
+                  "Neu: der Händler Nimbus. Ab Stufe 2 legt sein buntes Luftschiff ab und zu an eurer Start-Insel an. Am Tresen tauscht ihr Waren in großen Mengen gegen Alpha-Kerne, Wesenskristalle, alte Baupläne und Kosmetik.",
+                  "Drei neue Accessoires gibt es nur bei Nimbus: Kompass-Anhänger, Himmelswimpel und Fernrohr.",
+                  "Kleinere Verbesserungen: Die Garderobe nennt die Plätze jetzt eindeutig („Gürtel“ und „Am Gürtel“)."
               ]
 }
