@@ -1,15 +1,15 @@
 {
-    "version":  "0.10.3",
-    "downloadSize":  125180854,
+    "version":  "0.11.0",
+    "downloadSize":  128550138,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.10.3",
+    "title":  "Riftworks 0.11.0",
     "notes":  [
-                  "Bauen über den Inselrand: Beim Ziehen (B) folgt das Ende deinem Blick auch in die Luft – so baust du Brücken zu anderen Inseln (bis 40 m pro Zug).",
-                  "Von unten weiterbauen: An einer Wand entscheidet die Kante, auf die du zielst – Oberkante = oben drauf, Unterkante = darunter, sonst seitlich.",
-                  "Bodenplatten lassen sich auch von unten am Rand anbauen; an der Oberkante einer Wand kommt eine Decke bündig drauf.",
-                  "Lobby: Kesslers Begrüßung kommt erst nach der Landung – die Funksprüche im Intro laufen wieder zur richtigen Zeit.",
-                  "Online: sauberes Abmelden beim Beenden des Spiels.",
-                  "Fehlerbehebungen: Intro-Funk lief nach Start aus der Lobby verschoben · Fehlermeldungen beim Beenden einer Online-Sitzung."
+                  "Neue Story-Insel „Der Saatgut-Tresor“ mit dem Großkonstrukteur (4 Eingänge), dazu Bohrer Mk2 und Paletten-Einläufe: Konstruktor 1, Großkonstrukteur 2 – eine Palette wird direkt ausgepackt.",
+                  "Unterwegs: Hubschrauber „Libelle“ mit Cockpit-Start, dazu Greifhaken und Seilrutsche.",
+                  "Lebendige Welt: Flüsse und große Wasserfälle, schwebende Fragmente und Ranken, leuchtende Erzadern, Himmelsrochen, nachts leuchtende Natur, ein großer Mond, Milchstraße, Regen mit Pfützen, Regenbogen und Gewitter.",
+                  "Fotoapparat: Nach der Landung will Kessler Bilder von da oben (Taste P, Mausrad zoomt). Er antwortet auf besondere Motive – und seine Stimme klingt jetzt viel echter.",
+                  "Bauen: Baumenü neu sortiert, Bauliste mit „+“ (zeigt links, was dir noch fehlt), Bänder mit einem Klick aufrüsten, engere Band-Kurven und Industrie-Lampen für Wand und Decke.",
+                  "Fehlerbehebungen: Regen kam durch Wände und Decken · Blitze waren für Mitspieler unsichtbar."
               ]
 }
