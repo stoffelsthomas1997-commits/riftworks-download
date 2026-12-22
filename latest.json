@@ -1,15 +1,13 @@
 {
-    "version":  "0.13.0",
-    "downloadSize":  138066319,
+    "version":  "0.14.0",
+    "downloadSize":  138128442,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.13.0",
+    "title":  "Riftworks 0.14.0",
     "notes":  [
-                  "Kampf: Auf vorbeiziehenden Treibgut-Inseln leben jetzt Monster, dazu drei feste Boss-Inseln (Felsbulle, Kristallhirsch, Sturmwolf) mit Beute, Boss-Rezepten und Panzern aus dem Riss-Labor. Wer am Boden liegt, kann von Mitspielern wiederbelebt werden.",
-                  "Waffen: Bolzenwerfer und Schlagstock komplett neu. Der Schlagstock lässt sich aufrüsten (Schock betäubt, Plasma geht durch Panzer), Brand- und Explosivbolzen kommen aus dem Montagewerk – Taste R wechselt die Munition.",
-                  "Entdecken: freundliche Höhen-Tiere zum Streicheln, Tonbänder in Ruinen, ein Fotoalbum mit Kesslers Fotowünschen, eine geheime Insel im Sturm – und 31 Erfolge mit Accessoires als Belohnung (Taste J).",
-                  "Bauen: Blaupausen (Mitspieler sehen das Hologramm, bevor gebaut wird), Leistungsregler an Maschinen und Stufe 9 mit Teilchenbeschleuniger und Riss-Schmiede.",
-                  "Neues Helm-Visier als Anzeige (mit leisem Warnton bei wenig Leben oder Sauerstoff) und ein Handbuch (Taste K): Items suchen und sehen, was man zur Herstellung braucht.",
-                  "Fehlerbehebungen: Rohre ließen sich an manche Maschinen-Eingänge nicht direkt anschließen · seltsame Leuchtstäbe auf der Startinsel · Werkbank-Liste ragte unter die Schnellleiste."
+                  "Neu: der Zug-Fahrstuhl (Eisenbahn, ab Stufe 3). Er hebt ganze Züge auf andere Höhen – so erreicht ihr hoch gelegene Strecken und andere Inseln.",
+                  "Länge und Höhe frei: ein Sockel je Wagen (hintereinander setzen), Turmstücke stapeln den Fahrstuhl je 8 m höher. Das neue Stockwerk ergänzt sich auf allen Sockeln von selbst.",
+                  "Halte alle 8 m, wo ein Gleis anschließt – auch in der Mitte. Fährt der Zug oben auf derselben Seite weiter, wendet er im Fahrstuhl.",
+                  "Züge mit Fahrplan rufen den Fahrstuhl selbst. Von Hand: im Fahrstuhl-Menü [E] „Hierhin“ drücken oder im Führerstand Bild↑ / Bild↓."
               ]
 }
