@@ -1,15 +1,15 @@
 {
-    "version":  "0.12.0",
-    "downloadSize":  129013798,
+    "version":  "0.13.0",
+    "downloadSize":  138066319,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.12.0",
+    "title":  "Riftworks 0.13.0",
     "notes":  [
-                  "Gravit-Kernkraft (Forschungsstufe 8 nach dem Saatgut-Tresor): ein Kraftwerk wie früher die Atomkraftwerke – nur ohne Uran, mit eurem Gravit. Kessler erklärt alles per Funk.",
-                  "Gravit-Reaktor: riesig (24 × 18 m) mit 26-m-Kühlturm, Dampffahne und schwebendem Gravit-Kern. Liefert 5000 Strom, braucht Brennstoffzellen und Kühlwasser – ohne Wasser schaltet er ab.",
-                  "Neue Produktionskette: Mischer (Gravit + Wasser → Gravit-Schlamm), neue große Raffinerie mit drei Türmen (→ Gravi-Brennstoff), Großkonstrukteur baut daraus Gravit-Brennstoffzellen.",
-                  "Wasserpumpe: direkt in einen Fluss bauen, 60 Wasser pro Minute. Wasser fließt jetzt auch durch Rohre und Tankwagen (und weiter als Kanister aufs Band).",
-                  "Große Maschinen brauchen mehr Strom (Großkonstrukteur 220) · Rohrleitungen sind dicker.",
-                  "Fehlerbehebung: Die Taschenlampe warf manchmal Schatten der eigenen Arme und Werkzeuge."
+                  "Kampf: Auf vorbeiziehenden Treibgut-Inseln leben jetzt Monster, dazu drei feste Boss-Inseln (Felsbulle, Kristallhirsch, Sturmwolf) mit Beute, Boss-Rezepten und Panzern aus dem Riss-Labor. Wer am Boden liegt, kann von Mitspielern wiederbelebt werden.",
+                  "Waffen: Bolzenwerfer und Schlagstock komplett neu. Der Schlagstock lässt sich aufrüsten (Schock betäubt, Plasma geht durch Panzer), Brand- und Explosivbolzen kommen aus dem Montagewerk – Taste R wechselt die Munition.",
+                  "Entdecken: freundliche Höhen-Tiere zum Streicheln, Tonbänder in Ruinen, ein Fotoalbum mit Kesslers Fotowünschen, eine geheime Insel im Sturm – und 31 Erfolge mit Accessoires als Belohnung (Taste J).",
+                  "Bauen: Blaupausen (Mitspieler sehen das Hologramm, bevor gebaut wird), Leistungsregler an Maschinen und Stufe 9 mit Teilchenbeschleuniger und Riss-Schmiede.",
+                  "Neues Helm-Visier als Anzeige (mit leisem Warnton bei wenig Leben oder Sauerstoff) und ein Handbuch (Taste K): Items suchen und sehen, was man zur Herstellung braucht.",
+                  "Fehlerbehebungen: Rohre ließen sich an manche Maschinen-Eingänge nicht direkt anschließen · seltsame Leuchtstäbe auf der Startinsel · Werkbank-Liste ragte unter die Schnellleiste."
               ]
 }
