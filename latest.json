@@ -1,15 +1,15 @@
 {
-    "version":  "0.11.0",
-    "downloadSize":  128550138,
+    "version":  "0.12.0",
+    "downloadSize":  129013798,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.11.0",
+    "title":  "Riftworks 0.12.0",
     "notes":  [
-                  "Neue Story-Insel „Der Saatgut-Tresor“ mit dem Großkonstrukteur (4 Eingänge), dazu Bohrer Mk2 und Paletten-Einläufe: Konstruktor 1, Großkonstrukteur 2 – eine Palette wird direkt ausgepackt.",
-                  "Unterwegs: Hubschrauber „Libelle“ mit Cockpit-Start, dazu Greifhaken und Seilrutsche.",
-                  "Lebendige Welt: Flüsse und große Wasserfälle, schwebende Fragmente und Ranken, leuchtende Erzadern, Himmelsrochen, nachts leuchtende Natur, ein großer Mond, Milchstraße, Regen mit Pfützen, Regenbogen und Gewitter.",
-                  "Fotoapparat: Nach der Landung will Kessler Bilder von da oben (Taste P, Mausrad zoomt). Er antwortet auf besondere Motive – und seine Stimme klingt jetzt viel echter.",
-                  "Bauen: Baumenü neu sortiert, Bauliste mit „+“ (zeigt links, was dir noch fehlt), Bänder mit einem Klick aufrüsten, engere Band-Kurven und Industrie-Lampen für Wand und Decke.",
-                  "Fehlerbehebungen: Regen kam durch Wände und Decken · Blitze waren für Mitspieler unsichtbar."
+                  "Gravit-Kernkraft (Forschungsstufe 8 nach dem Saatgut-Tresor): ein Kraftwerk wie früher die Atomkraftwerke – nur ohne Uran, mit eurem Gravit. Kessler erklärt alles per Funk.",
+                  "Gravit-Reaktor: riesig (24 × 18 m) mit 26-m-Kühlturm, Dampffahne und schwebendem Gravit-Kern. Liefert 5000 Strom, braucht Brennstoffzellen und Kühlwasser – ohne Wasser schaltet er ab.",
+                  "Neue Produktionskette: Mischer (Gravit + Wasser → Gravit-Schlamm), neue große Raffinerie mit drei Türmen (→ Gravi-Brennstoff), Großkonstrukteur baut daraus Gravit-Brennstoffzellen.",
+                  "Wasserpumpe: direkt in einen Fluss bauen, 60 Wasser pro Minute. Wasser fließt jetzt auch durch Rohre und Tankwagen (und weiter als Kanister aufs Band).",
+                  "Große Maschinen brauchen mehr Strom (Großkonstrukteur 220) · Rohrleitungen sind dicker.",
+                  "Fehlerbehebung: Die Taschenlampe warf manchmal Schatten der eigenen Arme und Werkzeuge."
               ]
 }
