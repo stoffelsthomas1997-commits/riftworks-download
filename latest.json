@@ -1,15 +1,15 @@
 {
-    "version":  "0.19.0",
-    "downloadSize":  151657651,
+    "version":  "0.20.0",
+    "downloadSize":  151725665,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.19.0",
+    "title":  "Riftworks 0.20.0",
     "notes":  [
-                  "Der Bohrwurm ist jetzt eine riesige Maschine: drehender Bohrkopf mit Zähnen, glühender Schlund, Dampf und fliegende Felsen. Der Kopf klappt in vier Teile auf, und daraus fährt die neu gestaltete Station aus.",
-                  "Erd-Aufträge: An der Station bestellen Siedlungen von der Erde Bauteile. Auftrag annehmen, von Hand oder per Band füllen, Lift losschicken – zurück kommt eine Kiste mit Belohnung, bei großen Aufträgen auch ein Rezept. Je mehr ihr liefert, desto mehr vertraut euch die Erde.",
-                  "Die Station wächst mit der Geschichte: Nach jeder Stufe von 4 bis 9 fährt kostenlos ein Anbau aus dem Deck hoch, vom Tanklager bis zum Sendeturm.",
-                  "Schienen wie bei einer Achterbahn: neue Gleise auf Stelzen, und der ganze Zug schwebt auf Gravit-Energie.",
-                  "Schienen lassen sich frei in die Luft bauen und an leuchtenden Ringen andocken, auch hoch oben am Zug-Fahrstuhl. Den Fahrstuhl könnt ihr jetzt von unten aufstocken.",
-                  "Dazu kleine Fehlerbehebungen, zum Beispiel fehlte beim Gastgeber die Meldung „Stufe geschafft“. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
+                  "Der Strom-Zug fährt jetzt auf echten Radblöcken: Räder oben, außen und unter der Schiene halten ihn wie bei einer Achterbahn fest und folgen jeder Kurve, Steigung und Neigung.",
+                  "Gleise legen sich in die Kurve, und die Wagen kippen und federn mit – auch euer Blick, wenn ihr mitfahrt.",
+                  "Mehr Leben am Zug: Funken, Bremsglühen, Staub, Lichtkegel bei Nacht, Blinkleuchten und neue Fahrgeräusche.",
+                  "Fabriken leben: Laufende Maschinen beleuchten nachts den Boden, Rauch zieht mit dem Wind, heiße Maschinen flimmern und dampfen im Regen, große Maschinen haben Drehleuchten.",
+                  "Vögel setzen sich auf Masten, Bahnhöfe und Lager und fliegen weg, wenn jemand kommt. Nachts schwirren Motten um die Lampen, und im Sturm sprühen Strommasten Funken.",
+                  "Dazu kleine Korrekturen, zum Beispiel hat nur noch der Gravit-Zug den leuchtenden Schleier unter sich. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
