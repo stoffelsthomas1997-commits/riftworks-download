@@ -1,15 +1,15 @@
 {
-    "version":  "0.18.0",
-    "downloadSize":  151531668,
+    "version":  "0.19.0",
+    "downloadSize":  151657651,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.18.0",
+    "title":  "Riftworks 0.19.0",
     "notes":  [
-                  "Gravitose: Das neue Erz macht euch krank. Mit jeder zurückgeschickten Insel wird es schlimmer, sichtbar am Körper und im Visier, mit eigener Filmszene und Filmmusik. Im neuen Medizin-Labor sucht Kessler das Gegenmittel – wer durchhält, ist danach dauerhaft stärker.",
-                  "Der Raketenstart ist komplett neu: Startplatz im Morgengrauen, Countdown im Kontrollbunker, echtes Feuer und dichter Rauch, dazu eine neue Kabine mit Bildschirmen.",
-                  "Kessler klingt neu und redet nur noch, wenn es um die Geschichte geht. Praktisches steht jetzt als kurzer, stummer Hinweis im Visier.",
-                  "Die drei Story-Inseln gehören fest zum Fortschritt: erst das Hospital, dann der Saatgut-Tresor, dann der Staudamm. Das Finale öffnet sich, wenn alle drei wieder auf der Erde sind.",
-                  "Schmelzöfen arbeiten doppelt so schnell: Ein Bohrer I auf reiner Quelle lastet genau einen Ofen aus. Dazu neue Strommasten mit durchhängenden Leitungen.",
-                  "Dazu Fehlerbehebungen, zum Beispiel verrutschende Bodentexturen bei bewegten Inseln und Lücken in Bach und Wasserfall. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
+                  "Der Bohrwurm ist jetzt eine riesige Maschine: drehender Bohrkopf mit Zähnen, glühender Schlund, Dampf und fliegende Felsen. Der Kopf klappt in vier Teile auf, und daraus fährt die neu gestaltete Station aus.",
+                  "Erd-Aufträge: An der Station bestellen Siedlungen von der Erde Bauteile. Auftrag annehmen, von Hand oder per Band füllen, Lift losschicken – zurück kommt eine Kiste mit Belohnung, bei großen Aufträgen auch ein Rezept. Je mehr ihr liefert, desto mehr vertraut euch die Erde.",
+                  "Die Station wächst mit der Geschichte: Nach jeder Stufe von 4 bis 9 fährt kostenlos ein Anbau aus dem Deck hoch, vom Tanklager bis zum Sendeturm.",
+                  "Schienen wie bei einer Achterbahn: neue Gleise auf Stelzen, und der ganze Zug schwebt auf Gravit-Energie.",
+                  "Schienen lassen sich frei in die Luft bauen und an leuchtenden Ringen andocken, auch hoch oben am Zug-Fahrstuhl. Den Fahrstuhl könnt ihr jetzt von unten aufstocken.",
+                  "Dazu kleine Fehlerbehebungen, zum Beispiel fehlte beim Gastgeber die Meldung „Stufe geschafft“. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
