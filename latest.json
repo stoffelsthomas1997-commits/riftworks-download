@@ -1,15 +1,15 @@
 {
-    "version":  "0.22.0",
-    "downloadSize":  153080807,
+    "version":  "0.22.1",
+    "downloadSize":  153087541,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.22.0",
+    "title":  "Riftworks 0.22.1",
     "notes":  [
-                  "Unter Decken bauen geht jetzt immer: Wände, Türen, Treppen und Maschinen lassen sich auch setzen, wenn die Decke schon da ist.",
-                  "Neue kleine Bauteile: vier kleine Fundamente (4 × 2, 4 × 1, 2 × 2 und 1 × 1 m) schließen Lücken, dazu zwei kleine Treppen und eine kleine Rampe. Sie rasten von selbst an der Kante ein.",
-                  "Neue Insel „Rotsand“: eine große Wüste mit Schluchten und Sandstürmen. Nur dort gibt es Titan, Salz und Sonnenkristalle – für Akkus, Solarstrom und schnellere Mk3-Technik.",
-                  "Neues Fahrzeug: der Elektro-Lastwagen „Dromedar“ mit Ladestationen, Greifarm und vier Plätzen.",
-                  "Mehrere Loks in einem Zug ziehen gemeinsam: mehr Tempo und schnelleres Anfahren. Der Zug-Fahrstuhl kommt von selbst rechtzeitig auf das richtige Gleis.",
-                  "Dazu Korrekturen: Der Teilchenbeschleuniger bekommt wieder Strom, das Flügelmoped hat Motorklang, das Funkmast-Fenster überlappt nicht mehr. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
+                  "Halbe und kleine Fundamente setzt ihr seitlich an große jetzt oben oder unten bündig – je nachdem, wohin ihr zielt. Auch obendrauf und darunter, von oben wie von unten.",
+                  "Rasen und Fundament flackern nicht mehr: Liegt eine Platte auf Rasenhöhe, verschwindet das Gras darüber.",
+                  "Fundamente im Boden lassen sich wieder abbauen. Der Abbau-Modus zeigt sie rot durch den Rasen.",
+                  "Bild auf und Bild ab heben Fundamente und Treppen jetzt um einen halben Meter.",
+                  "Das Flügelmoped ist deutlich leiser.",
+                  "Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
