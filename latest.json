@@ -1,15 +1,15 @@
 {
-    "version":  "0.20.0",
-    "downloadSize":  151725665,
+    "version":  "0.21.0",
+    "downloadSize":  151809187,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.20.0",
+    "title":  "Riftworks 0.21.0",
     "notes":  [
-                  "Der Strom-Zug fährt jetzt auf echten Radblöcken: Räder oben, außen und unter der Schiene halten ihn wie bei einer Achterbahn fest und folgen jeder Kurve, Steigung und Neigung.",
-                  "Gleise legen sich in die Kurve, und die Wagen kippen und federn mit – auch euer Blick, wenn ihr mitfahrt.",
-                  "Mehr Leben am Zug: Funken, Bremsglühen, Staub, Lichtkegel bei Nacht, Blinkleuchten und neue Fahrgeräusche.",
-                  "Fabriken leben: Laufende Maschinen beleuchten nachts den Boden, Rauch zieht mit dem Wind, heiße Maschinen flimmern und dampfen im Regen, große Maschinen haben Drehleuchten.",
-                  "Vögel setzen sich auf Masten, Bahnhöfe und Lager und fliegen weg, wenn jemand kommt. Nachts schwirren Motten um die Lampen, und im Sturm sprühen Strommasten Funken.",
-                  "Dazu kleine Korrekturen, zum Beispiel hat nur noch der Gravit-Zug den leuchtenden Schleier unter sich. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
+                  "Drohnenports brauchen keine Route mehr: Jeder Port hat einen Namen und eine eigene Drohne. Mit [E] schickt ihr sie übers Menü los – einmal, pendelnd oder zurück nach Hause.",
+                  "Die Entfernung ist egal: Ports dürfen direkt nebeneinander stehen oder auf der fernsten Insel. Mehrere Drohnen können denselben Port anfliegen und landen nacheinander.",
+                  "Alle Fahrzeuge sehen neu aus: Albatros, Drohne, Gondel, Luftschiff, Lok, Wagen und Hubschrauber.",
+                  "Neue Führerstände: Lok und Hubschrauber haben innen echte Anzeigen, Hebel und Licht.",
+                  "Bremst der Zug länger, sprühen Funken an den Rädern.",
+                  "Dazu kleine Korrekturen: Die Tastenhilfe verdeckt keine Fenster mehr. Alte Drohnen-Routen fliegen einfach weiter. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
