@@ -1,15 +1,15 @@
 {
-    "version":  "0.16.0",
-    "downloadSize":  141102819,
+    "version":  "0.17.0",
+    "downloadSize":  142818983,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.16.0",
+    "title":  "Riftworks 0.17.0",
     "notes":  [
-                  "Am Himmel ist was los: Meteoritenschauer bringen Krater mit seltenem Erz, und ein Zug aus 30 Himmelsrochen fliegt über eure Insel.",
-                  "Waffenrad mit [T]: bis zu sechs Werkzeuge und Waffen gleichzeitig dabei. Dazu ein Ping-Rad ([G] halten) und Gesten ([N]).",
-                  "Aufgabenbrett mit [O] für die ganze Gruppe, beschriftbare Schilder sowie Produktions-Rechner und Lager-Suche im Handbuch ([K]).",
-                  "Bauen leichter gemacht: Splitter und Verbinder passen überall in vorhandene Bänder, Höhenförderer laufen in beide Richtungen ([B]), die Bauliste löscht ihr mit [Entf].",
-                  "Jeder Baum lässt sich ernten oder absägen. Wer am Stumpf weitersägt, hat dort für immer Platz. Bäume im Schatten sind jetzt schön grün statt schwarz.",
+                  "Boxen! Mit leeren Händen schlagt ihr per Linksklick zu, jeder dritte schnelle Treffer ist ein Haken. So könnt ihr euch von Anfang an wehren.",
+                  "Hammer und Meißel hat jetzt jeder ab der Landung am Gürtel: Erz, Kohle, Stein und Kristalle baut ihr damit 1,6-mal so schnell ab.",
+                  "Dritte Story-Insel: Der Staudamm. Dreht die Schieber auf, lasst den See ab und schickt ihn zur Erde. Belohnung: Wasserkraftwerk und doppelt so schnelle Rohre.",
+                  "Die Riss-Szene am Spielstart und die Erde sind komplett neu gestaltet, mit Gebirgen, Flüssen und Stadtlichtern bei Nacht.",
+                  "Schönere Welt: klare Bäche, Waldboden, plastische Wolken und ein bedrohlicher Gewitterhimmel mit Blitzen.",
                   "Dazu kleinere Verbesserungen und Fehlerbehebungen. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
