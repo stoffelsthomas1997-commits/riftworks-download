@@ -1,15 +1,15 @@
 {
-    "version":  "0.21.0",
-    "downloadSize":  151809187,
+    "version":  "0.22.0",
+    "downloadSize":  153080807,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.21.0",
+    "title":  "Riftworks 0.22.0",
     "notes":  [
-                  "Drohnenports brauchen keine Route mehr: Jeder Port hat einen Namen und eine eigene Drohne. Mit [E] schickt ihr sie übers Menü los – einmal, pendelnd oder zurück nach Hause.",
-                  "Die Entfernung ist egal: Ports dürfen direkt nebeneinander stehen oder auf der fernsten Insel. Mehrere Drohnen können denselben Port anfliegen und landen nacheinander.",
-                  "Alle Fahrzeuge sehen neu aus: Albatros, Drohne, Gondel, Luftschiff, Lok, Wagen und Hubschrauber.",
-                  "Neue Führerstände: Lok und Hubschrauber haben innen echte Anzeigen, Hebel und Licht.",
-                  "Bremst der Zug länger, sprühen Funken an den Rädern.",
-                  "Dazu kleine Korrekturen: Die Tastenhilfe verdeckt keine Fenster mehr. Alte Drohnen-Routen fliegen einfach weiter. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
+                  "Unter Decken bauen geht jetzt immer: Wände, Türen, Treppen und Maschinen lassen sich auch setzen, wenn die Decke schon da ist.",
+                  "Neue kleine Bauteile: vier kleine Fundamente (4 × 2, 4 × 1, 2 × 2 und 1 × 1 m) schließen Lücken, dazu zwei kleine Treppen und eine kleine Rampe. Sie rasten von selbst an der Kante ein.",
+                  "Neue Insel „Rotsand“: eine große Wüste mit Schluchten und Sandstürmen. Nur dort gibt es Titan, Salz und Sonnenkristalle – für Akkus, Solarstrom und schnellere Mk3-Technik.",
+                  "Neues Fahrzeug: der Elektro-Lastwagen „Dromedar“ mit Ladestationen, Greifarm und vier Plätzen.",
+                  "Mehrere Loks in einem Zug ziehen gemeinsam: mehr Tempo und schnelleres Anfahren. Der Zug-Fahrstuhl kommt von selbst rechtzeitig auf das richtige Gleis.",
+                  "Dazu Korrekturen: Der Teilchenbeschleuniger bekommt wieder Strom, das Flügelmoped hat Motorklang, das Funkmast-Fenster überlappt nicht mehr. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
