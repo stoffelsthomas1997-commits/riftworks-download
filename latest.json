@@ -1,15 +1,15 @@
 {
-    "version":  "0.23.0",
-    "downloadSize":  153898119,
+    "version":  "0.24.0",
+    "downloadSize":  154043724,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.23.0 – Die Altstadt",
+    "title":  "Riftworks 0.24.0 – Der Bauzug",
     "notes":  [
-                  "Die Altstadt: Nach dem Staudamm und Stufe 9 wartet die vierte und größte Story-Insel, eine ganze Fachwerk-Stadt mit Marktplatz, Kirche und Stadtmauer.",
-                  "Weckt die Stadt mit Akkus von Rotsand auf: Laternen und Brunnen gehen an, die Turmuhr läuft wieder. Den Kirchturm könnt ihr bis zur Glocke hochlaufen.",
-                  "Eine alte Straßenbahn fährt im Ring um die Stadt. Bis zu acht Leute können mitfahren.",
-                  "Nach der Rückkehr bleibt die Stadt unten auf der Erde sichtbar, nachts mit Lichtern. Dazu kommt eine neue Filmszene mit Kessler.",
-                  "Neue Bauteile als Belohnung: Fachwerkwände in vier Varianten und die Altstadt-Laterne.",
-                  "Fehler behoben: kleinere Korrekturen. Bitte alle Mitspieler aktualisieren – eure Spielstände bleiben erhalten."
+                  "Der Bauzug: Füllt ihn mit Material, fahrt los und lenkt. Er legt die Schienen direkt vor sich, auch in Kurven, bergauf und durch den Wald.",
+                  "Ihr stellt selbst ein, wie eng die Kurven werden und wie hoch die Strecke geht. Schienen von Hand bauen geht weiterhin und ist jetzt leichter: Kurven gelingen, offene Enden finden zusammen.",
+                  "Mitspieler im Kompass: Ihr seht oben, in welcher Richtung eure Freunde sind, wie weit weg, und ob jemand am Boden liegt.",
+                  "Das Ziel-Fenster zeigt jetzt zu jedem fehlenden Bauteil den nächsten Schritt: was ihr untersuchen, bauen oder von welcher Insel holen müsst.",
+                  "Besser geleitet: Der Weg nach Rotsand wird angezeigt, sobald ihr ihn für die Altstadt braucht, und das Aufgabenbrett schlägt vor, was gerade wirklich ansteht.",
+                  "Fehler behoben: Züge ohne Fahrer halten nach dem Laden an, Mitspieler sehen das nächste Insel-Ziel sofort. Bitte alle aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
