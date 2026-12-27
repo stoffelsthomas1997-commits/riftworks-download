@@ -1,15 +1,14 @@
 {
-    "version":  "0.25.0",
-    "downloadSize":  168647648,
+    "version":  "0.26.0",
+    "downloadSize":  169333562,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.25.0 – Neuer Look",
+    "title":  "Riftworks 0.26.0 – Vorspann und neue Menüs",
     "notes":  [
-                  "Neuer Look: Maschinen und Fahrzeuge sind jetzt rubinrot statt orange. Alle Bilder im Inventar, Baumenü und Handbuch sind neu gezeichnet.",
-                  "Neue Namen: Schmelzofen = Glutofen, Konstruktor = Feinwerk, Großkonstrukteur = Kryo-Werk, Raffinerie = Destillierturm, Biomasse-Brenner = Dampfmaschine, Teilchenbeschleuniger = Materie-Ring, Verstärkte Platte = Trägerplatte.",
-                  "Ladebildschirm: Der Wechsel vom Menü ins Spiel ist sauber. Wer beitritt, lädt alles dahinter – für die anderen läuft es fast ohne Ruckeln weiter.",
-                  "Spielbar mit Controller, und das ganze Spiel gibt es jetzt auch auf Englisch (Einstellungen → Spiel → Sprache).",
-                  "Riesige Fabriken laufen viel flüssiger. Nach dem Finale könnt ihr auf der Erde eine neue Stadt aufbauen.",
-                  "Außerdem: günstigere letzte Stufen, neue Mischungen in der Presse, neue Fluggeräusche, Meldungen überdecken sich nicht mehr. Bitte alle aktualisieren – eure Spielstände bleiben erhalten."
+                  "Wichtig: Neue Spiele konnten in 0.25.0 nach der Ankunftsszene abstürzen. Das ist behoben – bitte alle aktualisieren.",
+                  "Neuer Vorspann beim Spielstart: Luftschiff, der Riss bricht auf und schleudert den Schriftzug in Scherben heraus, mit eigener Filmmusik. Jede Taste überspringt ihn.",
+                  "Alle Menüs sind neu gestaltet: Türkis statt Orange, mit eigenen Formen.",
+                  "Anzugfarbe: Im Hauptmenü wählt ihr jetzt aus einer Farbpalette oder mischt eure eigene Farbe.",
+                  "Außerdem: dunkles Startbild statt grauem Blitz. Eure Spielstände bleiben erhalten."
               ]
 }
