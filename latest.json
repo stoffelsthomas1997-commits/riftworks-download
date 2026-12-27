@@ -1,15 +1,15 @@
 {
-    "version":  "0.24.0",
-    "downloadSize":  154043724,
+    "version":  "0.25.0",
+    "downloadSize":  168647648,
     "installerSize":  186368,
     "platform":  "Windows 10 / 11, 64 Bit",
-    "title":  "Riftworks 0.24.0 – Der Bauzug",
+    "title":  "Riftworks 0.25.0 – Neuer Look",
     "notes":  [
-                  "Der Bauzug: Füllt ihn mit Material, fahrt los und lenkt. Er legt die Schienen direkt vor sich, auch in Kurven, bergauf und durch den Wald.",
-                  "Ihr stellt selbst ein, wie eng die Kurven werden und wie hoch die Strecke geht. Schienen von Hand bauen geht weiterhin und ist jetzt leichter: Kurven gelingen, offene Enden finden zusammen.",
-                  "Mitspieler im Kompass: Ihr seht oben, in welcher Richtung eure Freunde sind, wie weit weg, und ob jemand am Boden liegt.",
-                  "Das Ziel-Fenster zeigt jetzt zu jedem fehlenden Bauteil den nächsten Schritt: was ihr untersuchen, bauen oder von welcher Insel holen müsst.",
-                  "Besser geleitet: Der Weg nach Rotsand wird angezeigt, sobald ihr ihn für die Altstadt braucht, und das Aufgabenbrett schlägt vor, was gerade wirklich ansteht.",
-                  "Fehler behoben: Züge ohne Fahrer halten nach dem Laden an, Mitspieler sehen das nächste Insel-Ziel sofort. Bitte alle aktualisieren – eure Spielstände bleiben erhalten."
+                  "Neuer Look: Maschinen und Fahrzeuge sind jetzt rubinrot statt orange. Alle Bilder im Inventar, Baumenü und Handbuch sind neu gezeichnet.",
+                  "Neue Namen: Schmelzofen = Glutofen, Konstruktor = Feinwerk, Großkonstrukteur = Kryo-Werk, Raffinerie = Destillierturm, Biomasse-Brenner = Dampfmaschine, Teilchenbeschleuniger = Materie-Ring, Verstärkte Platte = Trägerplatte.",
+                  "Ladebildschirm: Der Wechsel vom Menü ins Spiel ist sauber. Wer beitritt, lädt alles dahinter – für die anderen läuft es fast ohne Ruckeln weiter.",
+                  "Spielbar mit Controller, und das ganze Spiel gibt es jetzt auch auf Englisch (Einstellungen → Spiel → Sprache).",
+                  "Riesige Fabriken laufen viel flüssiger. Nach dem Finale könnt ihr auf der Erde eine neue Stadt aufbauen.",
+                  "Außerdem: günstigere letzte Stufen, neue Mischungen in der Presse, neue Fluggeräusche, Meldungen überdecken sich nicht mehr. Bitte alle aktualisieren – eure Spielstände bleiben erhalten."
               ]
 }
